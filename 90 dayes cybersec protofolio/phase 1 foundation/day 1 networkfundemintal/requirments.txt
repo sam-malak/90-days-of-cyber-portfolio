@@ -1,0 +1,27 @@
+requirements and how to use 
+re :Jason library ,dns library ,subprocess
+pip install dnspython
+how to use just add  or edit the domain you want and wait 10 to 15 sec for output 
+for adding the domain target_host = f"{sub}.example.com" the domain you want 
+
+
+top_100_subdomains = [
+    "www", "mail", "remote", "blog", "webmail", "server", "ns1", "ns2", "smtp", "secure",
+    "vpn", "m", "shop", "ftp", "mail2", "test", "portal", "admin", "dev", "support",
+    "api", "news", "imap", "pop3", "stats", "dns1", "dns2", "mx1", "mx2", "cloud",
+    "app", "help", "login", "pages", "cpanel", "forum", "docs", "media", "stage", "staging",
+    "images", "static", "demo", "status", "crm", "owa", "autodiscover", "en", "register", "accounts",
+    "billing", "client", "clients", "connect", "download", "files", "internal", "intranet", "jobs", "local",
+    "manage", "marketing", "members", "mobile", "monitor", "my", "network", "office", "online", "partner",
+    "partners", "payment", "payments", "portfolio", "print", "projects", "promo", "public", "reports", "research",
+    "router", "sales", "search", "secure2", "services", "share", "site", "sites", "sms", "source",
+    "sql", "staff", "store", "sync", "system", "tools", "track", "tracking", "update", "user",
+    "users", "video", "vps", "web", "wiki"
+] they are the simple top 100 used domains
+
+  
+        process = subprocess.run(
+            ["tracert", "-d", "-4", ip_address],#any options in traceroutes
+            capture_output=True,
+            text=True
+        ) for handling and integrated traceroute
